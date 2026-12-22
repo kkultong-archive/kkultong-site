@@ -26,4 +26,13 @@ if os.path.isdir(L):
     o = 'for cc in ORDER_C:\n'
     if o in p:  # 새 분류(소방·건설 등)가 글 목록에서 빠지지 않게
         open('pages.py', 'w', encoding='utf-8').write(p.replace(o, 'for cc in ORDER_C + [c for c in dict.fromkeys(x[3] for x in ALLP) if c not in ORDER_C]:\n'))
+    pf = os.path.join(L, 'patches.py')
+    if os.path.exists(pf):
+        ns = {}; exec(open(pf, encoding='utf-8').read(), ns)
+        for fn, old, new in ns.get('P', []):
+            if not os.path.exists(fn): print('patch: no file', fn); continue
+            x = open(fn, encoding='utf-8').read()
+            if new in x: continue
+            if old not in x: print('patch: not found', fn); continue
+            open(fn, 'w', encoding='utf-8').write(x.replace(old, new, 1))
 print('live ok')
