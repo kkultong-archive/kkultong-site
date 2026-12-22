@@ -26,8 +26,7 @@ if os.path.isdir(L):
     o = 'for cc in ORDER_C:\n'
     if o in p:  # 새 분류(소방·건설 등)가 글 목록에서 빠지지 않게
         open('pages.py', 'w', encoding='utf-8').write(p.replace(o, 'for cc in ORDER_C + [c for c in dict.fromkeys(x[3] for x in ALLP) if c not in ORDER_C]:\n'))
-    pf = os.path.join(L, 'patches.py')
-    if os.path.exists(pf):
+    for pf in sorted(os.path.join(L, f) for f in os.listdir(L) if re.fullmatch(r'patches(_\w+)?\.py', f)):  # patches.py 다음 patches_날짜.py
         ns = {}; exec(open(pf, encoding='utf-8').read(), ns)
         for fn, old, new in ns.get('P', []):
             if not os.path.exists(fn): print('patch: no file', fn); continue
