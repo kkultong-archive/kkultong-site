@@ -50,3 +50,12 @@ P += [
  ('pages.py', """<div class="card"><h2>바로 계산해 보기</h2>' + btns + '</div>' + more)""", """<div class="card"><h2>바로 계산해 보기</h2>' + btns + '</div>' + COUPB.get(s, '') + more)"""),
  ('pages.py', 'NAME = {t[0]: t[1] for t in T}', 'CDISC = ' + repr(_D) + '\nCOUPB = ' + repr(_C) + '\nNAME = {t[0]: t[1] for t in T}'),
 ]
+
+# 12-23 애드센스 보완: 근거 링크·고침·보강(sources.py)
+P += [
+ ('pages.py', "{PHOTOS(s, body)}{MORE.get(s, '')}</div>'", "{PHOTOS(s, POSTX(s, body + MORE.get(s, '')))}{SRCB(s)}</div>'"),
+ ('pages.py', '_r = max(_p, REVIEW)\n', '_r = max(_p, REVIEW, RV.get(s, ""))\n'),
+ ('pages.py', 'NAME = {t[0]: t[1] for t in T}\n', "NAME = {t[0]: t[1] for t in T}\nexec(open('sources.py', encoding='utf-8').read())\n"),
+ ('pages.py', '집에 머무를 수 있는 상황이라면 2주치를 비축해 두라는 권고도 많습니다.</p>', '집에 머무를 수 있는 상황이라면 2주치를 비축해 두라는 권고도 많습니다.</p>\n<h2>우리나라 안내는 두 가지로 나뉩니다</h2>\n<p>대피할 때 들고 나가는 가방은 <b>약 3일분</b>, 전쟁 같은 비상사태에 대비해 집에 두는 물자는 <b>30일분</b>을 권합니다. 구청이 안내하는 집 비축 목록에는 쌀·라면·통조림과 함께 버너와 부탄가스 15개 이상, 담요, 건전지 라디오, 손전등이 들어 있습니다. 처음부터 30일분을 채우기 어려우면 3일분 가방부터 만들고, 장볼 때마다 조금씩 늘리면 됩니다.</p>'),
+ ('pages.py', '비상용품 안내를 함께 참고하세요.</p>\n</div>', "비상용품 안내를 함께 참고하세요.</p>''' + SRCB('emergency-food-3days') + '''\n</div>"),
+]
