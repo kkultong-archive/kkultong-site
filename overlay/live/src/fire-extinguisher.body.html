@@ -1,0 +1,13 @@
+<h1>소화기 개수 계산기 (능력단위)</h1>
+<p class="lead">건물 용도와 바닥면적을 넣으면 화재안전기술기준(NFTC 101)의 능력단위 기준으로 필요한 능력단위와 소화기 최소 개수를 계산합니다. 층마다·방마다 두는 배치 기준은 아래 설명을 함께 보세요.</p>
+<div class="card">
+ <div class="row"><label for="use">건물(해당 층) 용도</label><select id="use"><option value="30">위락시설 (30㎡마다 1단위)</option><option value="50">공연장·집회장·관람장·문화재·장례식장·의료시설 (50㎡마다)</option><option value="100" selected>근린생활·판매·운수·숙박·노유자·전시장·공동주택·업무·방송통신·공장·창고 등 (100㎡마다)</option><option value="200">그 밖의 용도 (200㎡마다)</option></select></div>
+ <div class="row"><label for="area">바닥면적 (㎡)</label><input id="area" class="m" inputmode="decimal" value="330"></div>
+ <div class="row"><label for="fp">주요 구조부가 내화구조이고 벽·반자 마감이 불연·준불연·난연재료</label><select id="fp"><option value="1">아니오 (기준면적 그대로)</option><option value="2">예 (기준면적 2배)</option></select></div>
+ <div class="row"><label for="unit">소화기 1개의 능력단위 (A급 숫자, 제품 표시 확인)</label><input id="unit" class="m" inputmode="numeric" value="3"></div>
+ <div class="big" id="out"></div>
+</div>
+<div class="ad">광고 자리</div>
+<div class="card txt"><h2>계산 방법</h2><ul><li><b>필요 능력단위</b> = 바닥면적 ÷ 용도별 기준면적 (소수점은 올림)</li><li><b>내화구조 + 불연·준불연·난연 마감</b>이면 기준면적을 2배로 봅니다.</li><li><b>소화기 최소 개수</b> = 필요 능력단위 ÷ 소화기 1개의 능력단위 (올림)</li></ul><p>예: 근린생활시설 330㎡, 내화구조 아님, A급 3단위 소화기 → 330 ÷ 100 = 3.3 → 4단위 → 4 ÷ 3 = 1.33 → <b>2개</b>. 소화기 몸통에 적힌 "A3 B5 C" 같은 표시에서 A 뒤 숫자가 일반화재 능력단위입니다.</p></div>
+<div class="card txt"><h2>개수만 맞추면 끝이 아닙니다 (배치 기준)</h2><ul><li><b>층마다</b> 둡니다. 한 층이 여러 거실로 나뉘어 있으면 <b>바닥면적 33㎡ 이상인 거실마다</b>도 둡니다.</li><li>건물 어느 곳에서든 소화기까지 <b>걸어서 20m 이내</b>(대형소화기는 30m 이내)여야 합니다.</li><li>바닥에서 <b>높이 1.5m 이하</b>, 손쉽게 쓸 수 있는 곳에 두고 "소화기" 표지를 붙입니다.</li><li>보일러실·음식점 주방·발전실 같은 부속 용도에는 위 계산과 별도로 추가 설치 기준이 있습니다.</li></ul><p>그래서 실제 개수는 이 계산 결과보다 많아지는 경우가 흔합니다. 이 계산기는 능력단위 기준의 <b>최소 개수</b>만 알려 줍니다.</p></div>
+<div class="card txt"><h2>알아 둘 점</h2><ul><li>이 계산기는 참고용입니다. 건물의 용도 판정, 부속 용도 추가 설치, 다른 소화설비가 있을 때의 감소 규정은 넣지 않았습니다.</li><li>최종 판단은 관할 소방서나 소방시설 설계·관리업체에 확인하세요.</li></ul></div>
