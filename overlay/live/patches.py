@@ -15,6 +15,7 @@ for _d, _s in {
  '2026-12-20': 'pension-irp-tax-credit-2026',
  '2026-12-21': 'card-deduction-guide-2026',
  '2026-12-22': 'hometown-donation-tax-credit-2026 fire-extinguisher-install-standard-2026',
+ '2026-12-23': 'multi-use-business-fire-certificate apartment-defect-warranty-period',
 }.items():
     for _x in _s.split(): PUB[_x] = _d
 P += [
@@ -29,4 +30,23 @@ P += [
  ('build.py', "_sh.copy('src/../design.css','assets/design.css')", "_sh.copy('src/../design.css','assets/design.css'); open('assets/design.css', 'a', encoding='utf-8').write(open('theme3.css', encoding='utf-8').read())"),
  ('build.py', "exec(open('pages.py').read())", "exec(open('home2.py', encoding='utf-8').read()); exec(open('pages.py').read())"),
  ('build.py', '<link rel="stylesheet" href="{up}assets/design.css">', '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap"><link rel="stylesheet" href="{up}assets/design.css">'),
+]
+
+# 12-23 쿠팡 링크(사장님 21:53 직접 지시로 만든 것, 활동 채널 추가완료 12-22 23:26 확인). 고지 문구는 링크보다 먼저, 글 맨 위. 상품 이름은 파트너스 화면 그대로. 3번(360ml K급)은 주방용 기준에 맞는지 확인 못 해 넣지 않음
+_L = 'https://link.coupang.com/a/'
+COUP = {
+ 'fire-extinguisher-install-standard-2026': ('소화기 고를 때 볼 것: 능력단위 표시, 제조일(분말소화기는 10년), KC·KFI 인증 표시', [('대동소방 ABC 분말형 소화기 가정용 3.3kg', 'jGwAiCb1CS'), ('아이로드 KFI 자동차 겸용 ABC 분말 소화기 1.5kg', 'jGS8ng3eCG')]),
+ 'dog-food-amount-guide': ('눈대중으로 푸면 양이 매번 달라집니다. 그램으로 재는 도구가 있으면 편합니다.', [('도그스쿱 사료 무게 측정 스푼', 'jGTO4AsCPs'), ('모이쯔 스마트 자동급식기 4L', 'jGUtbuIL8u')]),
+ 'dog-cat-water-intake-guide': ('물그릇은 자주 씻을 수 있고 미끄러지지 않는 것이 좋습니다.', [('올스텐 미끄럼방지 밥그릇·물그릇', 'jGV1H00kJE'), ('페키움 정수기·급식기 묶음(두 가지가 같이 들어 있습니다)', 'jGU6YdtuW4')]),
+ 'first-year-dog-care-checklist': ('첫 달에 가장 많이 쓰는 것부터 준비하세요. 하네스는 가슴둘레를 재고 고르세요.', [('탐사 실속형 배변패드 50개입', 'jGWoznqwmq'), ('해피펫밀리 데이지 하네스 리드줄 세트', 'jGW6iKHL0C')]),
+ 'diet-calorie-basics': ('칼로리 계산은 음식 무게를 재는 데서 시작합니다.', [('카스 주방용 저울 K23', 'jGXKozYACq')]),
+}
+_D = '<p class="disc" style="background:#fff1c2;border:2px solid #1a0d08;border-radius:8px;padding:12px 14px;font-weight:700;margin:0 0 14px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
+def _box(n, items):
+    return '<div class="card"><h2>같이 보면 좋은 상품</h2><p>' + n + '</p><div class="rel" style="grid-template-columns:1fr">' + ''.join('<a href="' + _L + c + '" target="_blank" rel="sponsored nofollow noopener">' + a + ' — 쿠팡에서 보기</a>' for a, c in items) + '</div><p class="note">2026-12-23 작성일 기준 상품입니다. 가격과 재고는 쿠팡에서 확인하세요. 직접 써 본 후기가 아닙니다.</p></div>'
+_C = {k: _box(*v) for k, v in COUP.items()}
+P += [
+ ('pages.py', '최종 검토 {_r}</p><p class="lead">', '최종 검토 {_r}</p>{CDISC if s in COUPB else ""}<p class="lead">'),
+ ('pages.py', """<div class="card"><h2>바로 계산해 보기</h2>' + btns + '</div>' + more)""", """<div class="card"><h2>바로 계산해 보기</h2>' + btns + '</div>' + COUPB.get(s, '') + more)"""),
+ ('pages.py', 'NAME = {t[0]: t[1] for t in T}', 'CDISC = ' + repr(_D) + '\nCOUPB = ' + repr(_C) + '\nNAME = {t[0]: t[1] for t in T}'),
 ]
