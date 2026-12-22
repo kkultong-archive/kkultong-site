@@ -7,13 +7,14 @@ SRC = {
  'health-insurance-after-quitting': [('찾기쉬운 생활법령정보: 임의계속가입', _EZ + '1063/2-1-3-5/parsed/content.view.html'), ('피부양자 소득·재산 기준(국민건강보험법 시행규칙 별표 1의2)', 'https://www.law.go.kr/flDownload.do?flSeq=120798031'), LAW('국민건강보험법')],
  'insurance-4-2026': [_NH, LAW('국민연금법'), LAW('고용보험법')],
  'salary-net-table-2026': [_NH, LAW('국민연금법'), LAW('소득세법')],
- 'insurance-rates-2027': [LAW('국민연금법'), LAW('국민건강보험법')],
+ 'insurance-rates-2027': [('정책브리핑: 2027년 장기요양보험료율 결정(보건복지부)', 'https://www.korea.kr/news/policyNewsView.do?newsId=148974757'), LAW('국민연금법'), LAW('국민건강보험법')],
+ 'prepayment-fee-loan-refinance': [('금융위원회 보도자료: 중도상환수수료율 인하', 'https://www.fsc.go.kr/no010101/83833'), ('금융위원회: 중도상환수수료 개편 질문과 답', 'https://www.fsc.go.kr/po020201/83840')],
  'diet-calorie-basics': [('질병관리청 국가건강정보포털: 비만과 허리둘레 기준', 'https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=39')],
  'emergency-food-3days': [('미국 정부 재난대비 안내 Ready.gov: 물 비축(영어)', 'https://www.ready.gov/water'), ('도봉구청: 비상대비물자 준비요령', 'https://www.dobong.go.kr/Contents.asp?code=10010087&tab=5'), ('연수구청: 가족비상계획', 'https://www.yeonsu.go.kr/safety/safe/keeper/emergency.asp')],
  'fair-draw-tips': [('MDN 웹 문서: 암호용 난수 함수', 'https://developer.mozilla.org/ko/docs/Web/API/Crypto/getRandomValues'), LAW('개인정보 보호법')],
  'stamp-on-document': [LAW('형법'), LAW('전자서명법')],
  'annual-leave-rules': [LAW('근로기준법')], 'overtime-pay-calc': [LAW('근로기준법')],
- 'weekly-holiday-pay-2026': [LAW('근로기준법'), LAW('근로기준법 시행령')],
+ 'weekly-holiday-pay-2026': [('고용노동부: 주휴수당 행정해석 변경 안내(2021.8.4)', 'https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20210802167'), LAW('근로기준법'), LAW('근로기준법 시행령')],
  'minimum-wage-2027': [LAW('최저임금법')],
  'employment-contract-checklist': [LAW('근로기준법'), LAW('최저임금법')],
  'severance-pay-how-much': [LAW('근로자퇴직급여 보장법'), LAW('근로기준법')],
@@ -23,16 +24,16 @@ SRC = {
  'anniversary-counting': [LAW('민법'), LAW('행정기본법')],
  'brokerage-fee-calculation-2026': [LAW('공인중개사법 시행규칙')],
  'house-buying-extra-costs': [LAW('지방세법'), LAW('공인중개사법 시행규칙')],
- 'car-tax-annual-payment-2027': [LAW('지방세법')],
- 'card-deduction-guide-2026': [LAW('조세특례제한법')], 'hometown-donation-tax-credit-2026': [LAW('조세특례제한법')],
- 'deposit-interest-tax-2026': [LAW('소득세법')], 'income-tax-rate-table-2026': [LAW('소득세법')],
+ 'car-tax-annual-payment-2027': [('서울시: 2026년 자동차세 연납 안내', 'https://news.seoul.go.kr/gov/archives/574407'), LAW('지방세법')],
+ 'card-deduction-guide-2026': [('국회예산정책처: 2026년 개정세법 심의 결과', 'https://nabo.go.kr/ko/notice/releasesView.do?idx=9605'), LAW('조세특례제한법')], 'hometown-donation-tax-credit-2026': [('국회예산정책처: 2026년 개정세법 심의 결과', 'https://nabo.go.kr/ko/notice/releasesView.do?idx=9605'), LAW('조세특례제한법')],
+ 'deposit-interest-tax-2026': [LAW('소득세법'), LAW('조세특례제한법')], 'income-tax-rate-table-2026': [LAW('소득세법')],
  'pension-irp-tax-credit-2026': [LAW('소득세법')], 'freelancer-33-tax': [LAW('소득세법')],
- 'freelancer-income-tax-filing-guide': [LAW('소득세법')], 'year-end-tax-settlement-guide': [LAW('소득세법')],
+ 'freelancer-income-tax-filing-guide': [LAW('소득세법')], 'year-end-tax-settlement-guide': [('국회예산정책처: 2026년 개정세법 심의 결과', 'https://nabo.go.kr/ko/notice/releasesView.do?idx=9605'), LAW('소득세법')],
  'vat-calculation-method-2026': [LAW('부가가치세법')],
- 'jeonse-contract-checklist': [LAW('주택임대차보호법')], 'rent-conversion-rate-2026': [LAW('주택임대차보호법')],
+ 'jeonse-contract-checklist': [LAW('주택임대차보호법'), LAW('국세징수법')], 'rent-conversion-rate-2026': [LAW('주택임대차보호법')],
  'dog-registration-fine': [LAW('동물보호법')], 'first-year-dog-care-checklist': [LAW('동물보호법')],
 }
-RV = {k: '2026-12-23' for k in 'health-insurance-after-quitting insurance-4-2026 diet-calorie-basics emergency-food-3days fair-draw-tips gpa-convert-tips loan-repayment-compare stock-averaging-down-math'.split()}
+RV = {k: '2026-12-23' for k in 'health-insurance-after-quitting insurance-4-2026 diet-calorie-basics emergency-food-3days fair-draw-tips gpa-convert-tips loan-repayment-compare stock-averaging-down-math insurance-rates-2027 card-deduction-guide-2026 deposit-interest-tax-2026 weekly-holiday-pay-2026 jeonse-contract-checklist car-tax-annual-payment-2027 prepayment-fee-loan-refinance year-end-tax-settlement-guide hometown-donation-tax-credit-2026 dog-registration-fine'.split()}
 FIXES = {
  'health-insurance-after-quitting': [
   ('소득뿐 아니라 <b>재산(집·자동차)</b>에도 보험료가 부과되어 고지서가 예상보다 커질 수 있습니다.', '소득뿐 아니라 <b>집·토지·전월세 보증금 같은 재산</b>에도 보험료가 붙어 고지서가 예상보다 커질 수 있습니다. 자동차에 매기던 보험료는 2024년에 없어졌고, 재산은 과세표준에서 1억 원을 먼저 뺀 뒤 계산합니다.'),
@@ -45,6 +46,37 @@ FIXES = {
   ('재산세 과세표준 합계가 일정 금액 이하여야 하고, 일정 금액을 넘으면 연 소득이 낮아야 합니다.', '재산세 과세표준 합계가 <b>5억 4,000만 원 이하</b>여야 합니다. 5억 4,000만 원 초과 9억 원 이하면 연 소득이 1,000만 원 이하일 때만 됩니다. 시세가 아니라 재산세 고지서에 적힌 과세표준으로 봅니다.'),
   ('사업자등록이 있으면 원칙적으로 어렵습니다.', '사업소득이 없어야 합니다. 사업자등록이 없고 사업소득이 연 500만 원 이하면 없는 것으로 봅니다(주택임대소득은 이 예외에서 빠집니다).'),
  ],
+ 'insurance-rates-2027': [
+  ('장기요양보험료율은 건강보험료와 별도로 정해지는데, 2027년분은 이 글을 쓴 시점에 확정 소식을 확인하지 못했습니다. 고용보험은 2026년 근로자 0.9%를 기준으로 계산하며, 변경이 있으면 급여명세서로 확인하세요. 이 글의 표에는 국민연금과 건강보험만 넣었습니다.', '<b>장기요양보험은 오릅니다.</b> 보건복지부 장기요양위원회가 2026년 10월 30일 2027년 요율을 건강보험료의 13.90%(소득의 0.9994%)로 정했습니다. 2026년은 13.14%(소득의 0.9448%)였습니다. 월급 300만 원이면 건강보험료 107,850원에 붙는 장기요양보험료가 약 14,170원에서 약 14,990원으로 820원쯤 늘어납니다. 국민연금 7,500원과 합치면 한 달에 약 8,320원을 더 냅니다. 고용보험은 정부가 인상을 추진하고 있어, 확정되기 전까지는 근로자 0.9%로 계산합니다. 위 표에는 국민연금과 건강보험만 넣었습니다.'),
+ ],
+ 'card-deduction-guide-2026': [
+  ('<b>대중교통 40% 우대는 바뀔 수 있습니다</b> — 정부 세제개편안에는 내년 사용분부터 대중교통 우대공제율을 없애는 내용이 들어 있습니다. 국회 확정 전이므로 확정 여부는 국세청 공지로 확인하세요.', '<b>대중교통 40% 우대는 올해 사용분까지입니다</b> — 2026년 12월 2일 국회를 통과한 개정 세법에 대중교통 우대공제를 없애는 내용이 들어갔습니다. 2027년 사용분부터는 신용카드 15%, 체크카드·현금영수증 30%로 계산합니다. 연 100만 원을 신용카드로 쓰면 공제액이 40만 원에서 15만 원으로 줄어드는 셈입니다. 도서·공연·체육시설 공제는 반대로 총급여 7,000만 원 제한이 없어집니다. 2027년 초에 하는 연말정산은 2026년 사용분이라 위 표 그대로입니다.'),
+ ],
+ 'hometown-donation-tax-credit-2026': [
+  ('<b>내년 기부분은 바뀔 수 있습니다</b> — 정부가 낸 세법 개정안에 일부 지역 기부의 공제율을 높이는 내용이 들어 있습니다. 올해 12월에 내는 기부는 위 표의 공제율을 따르고, 내년분은 확정 내용을 국세청·행정안전부 공지로 확인하세요.', '<b>내년 기부분은 계산이 달라집니다</b> — 2026년 12월 2일 국회를 통과한 개정 세법에 지역을 네 권역으로 나눠 지방을 우대하는 내용이 들어갔습니다. 권역별 공제율은 이 글에서 확인하지 못해 적지 않았습니다. 올해 12월에 내는 기부는 위 표를 따르고, 내년분은 국세청·행정안전부 공지로 확인하세요.'),
+ ],
+ 'year-end-tax-settlement-guide': [
+  ('요건이 까다로우니 국세청 홈택스 모의계산으로 확인하세요.', '요건이 까다로우니 국세청 홈택스 모의계산으로 확인하세요. 공제받을 수 있는 월세 한도는 연 1,000만 원이었는데, 2026년 12월 국회를 통과한 개정 세법에서 1,400만 원으로 올랐습니다. 늘어난 한도가 언제 낸 월세부터 적용되는지는 국세청 안내로 확인하세요.'),
+ ],
+ 'deposit-interest-tax-2026': [
+  ('<b>비과세종합저축</b>: 만 65세 이상, 장애인 등 요건에 맞으면 한도 안에서 이자소득세가 면제됩니다.', '<b>비과세종합저축</b>: 원금 5,000만 원까지 이자에 세금이 없습니다. 2026년부터는 나이만으로 새로 가입할 수 없고, <b>만 65세 이상이면서 기초연금을 받는 분</b>, 장애인, 기초생활수급자, 국가유공 상이자 등이 가입할 수 있습니다.'),
+  ('<b>조합 예탁금</b>: 농협·신협 등 조합 상품은 별도의 세금 특례가 있었습니다.', '<b>조합 예탁금</b>: 농협·신협 같은 조합 상품에는 별도 특례가 있습니다. 2026년 가입분부터는 소득이 높은 준조합원에게 5%의 세금을 매깁니다. 소득 기준은 가입할 조합에서 확인하세요.'),
+  ('비과세종합저축은 만 65세 이상·장애인 등 요건이 맞아야 가입할 수 있고, ', '비과세종합저축은 기초연금을 받는 만 65세 이상, 장애인 등 요건이 맞아야 새로 가입할 수 있고, '),
+ ],
+ 'weekly-holiday-pay-2026': [
+  ('고용노동부 해석은 마지막 주 근무일을 다 채우고, <b>그다음 주 월요일까지 근로관계가 이어져 있어야</b> 그 주의 주휴수당이 생긴다는 것입니다. 금요일까지 일하고 그날 퇴사 처리하면 받지 못할 수 있으니 퇴사일을 정할 때 확인하세요.', '받을 수 있습니다. 고용노동부는 2021년 8월 해석을 바꿔, 다음 주에 일할 예정이 없어도 <b>그 1주일(7일) 동안 근로관계가 이어지고 근무일을 다 채웠다면</b> 주휴수당이 생긴다고 봅니다. 월요일부터 금요일까지 일하는 사람이라면 일요일까지 소속이 유지되고 다음 월요일이 퇴직일이면 받습니다. 금요일까지 일하고 토요일자로 퇴직 처리되면 7일을 채우지 못해 받지 못할 수 있으니, 사직서의 퇴직일을 꼭 확인하세요.'),
+ ],
+ 'jeonse-contract-checklist': [
+  ('세금 체납 여부는 임대인 동의를 받아 국세·지방세 납세증명서로 확인할 수 있습니다.', '세금 체납은 두 번 확인할 수 있습니다. 계약 전에는 임대인에게 국세·지방세 납세증명서를 요구하거나 동의를 받아 열람합니다. <b>계약한 뒤 임대차가 시작되는 날까지는 보증금이 1,000만 원을 넘으면 임대인 동의 없이도</b> 계약서와 신분증을 들고 세무서(국세)와 시·군·구청(지방세)에서 열람할 수 있습니다.'),
+  ('전입신고를 마친 다음 날 0시부터 대항력이 생기고', '이사해서 살기 시작하고 전입신고까지 마치면 다음 날 0시부터 대항력이 생기고'),
+ ],
+ 'car-tax-annual-payment-2027': [
+  ('이미 납부한 연납분은 다음 해에 자동으로 이어지지 않아 매년 신청해야 합니다.', '작년에 연납했다면 신청하지 않아도 납부서가 오는 지역이 많습니다. 납부서가 와도 기한 안에 내지 않으면 할인은 없습니다.'),
+ ],
+ 'dog-registration-fine': [
+  ('외장형 인식표·내장형 칩 중 선택할 수 있습니다.', '몸에 넣는 내장형 칩과 목걸이에 다는 외장형 무선식별장치 중에서 고릅니다. 이름과 전화번호만 새긴 인식표는 등록으로 인정되지 않습니다.'),
+ ],
+ 'parental-leave-pay-2026': [('8세 이하(초등 2학년 이하) 자녀를 둔 부모', '8세 이하 또는 초등학교 2학년 이하 자녀를 둔 부모')],
  'diet-calorie-basics': [('<li>한 달에 체중의 5% 이내로 천천히 줄이면 요요 위험이 낮습니다.</li>', '<li>위 계산처럼 일주일에 0.5kg 안팎으로 천천히 줄이는 계획이 오래 버티기 쉽습니다.</li>')],
  'insurance-4-2026': [('월 60시간(주 15시간) 이상 일하는 근로자는 아르바이트도 4대보험 대상입니다.', '월 60시간(주 15시간) 이상 일하는 근로자는 아르바이트도 4대보험 대상입니다. 산재보험은 일하는 시간과 관계없이 적용됩니다.')],
 }
@@ -62,3 +94,6 @@ def SRCB(s):
     v = SRC.get(s)
     if not v: return ''
     return '<h2>근거 원문 보기</h2><ul>' + ''.join('<li><a href="' + u + '" target="_blank" rel="noopener">' + n + '</a></li>' for n, u in v) + '</ul>'
+# 이후 보완은 sources_날짜.py 를 새로 만들어 SRC·RV·FIXES·ADD 를 고친다(이 파일을 통째로 다시 올리지 않는다)
+import glob as _g
+for _f in sorted(_g.glob('sources_*.py')): exec(open(_f, encoding='utf-8').read())
