@@ -1,0 +1,32 @@
+<h1>우리 가게, 소방 완비증명 받아야 하나요?</h1>
+<p class="lead">업종을 고르고 넓이와 층을 넣으면 안전시설등 완비증명서 대상인지 알려 줍니다. 계약하기 전에 먼저 확인하세요. 대상인데 모르고 인테리어를 끝내면 뜯고 다시 하는 일이 생깁니다.</p>
+<div class="card">
+ <div class="row"><label for="biz">무슨 가게인가요?</label><select id="biz"><option value="food">음식점·카페·제과점</option><option value="academy">학원</option><option value="pc">PC방·오락실</option><option value="song">노래방</option><option value="pub">단란주점·유흥주점</option><option value="gosi">고시원</option><option value="golf">실내 스크린골프장</option><option value="care">산후조리원</option><option value="esc">방탈출카페·키즈카페·만화카페</option><option value="movie">영화관·비디오방</option><option value="bath">찜질방·목욕탕</option><option value="massage">안마시술소</option><option value="etc">그 밖의 가게</option></select></div>
+ <div id="gF">
+  <div class="row"><label for="farea">영업장 바닥면적 (㎡)</label><input id="farea" inputmode="decimal" value="120"></div>
+ </div>
+ <div id="gL">
+  <div class="row"><label for="floor">몇 층인가요?</label><select id="floor"><option value="up">2층 이상</option><option value="g">1층, 또는 땅과 바로 닿는 층</option><option value="b">지하층</option></select></div>
+  <div id="gD">
+   <div class="row"><label for="door">주된 출입문이 바깥 땅과 바로 이어지나요?</label><select id="door"><option value="y">네, 문을 열면 바로 바깥</option><option value="n">아니오, 건물 안 복도를 거침</option></select></div>
+   <div class="row"><label for="duplex">가게 안 계단으로 위층이나 아래층까지 같이 쓰나요?</label><select id="duplex"><option value="n">아니오, 한 층만</option><option value="y">네, 복층</option></select></div>
+  </div>
+ </div>
+ <div id="gA">
+  <div class="row"><label for="room">강의실·교무실·상담실·휴게실 넓이 합계 (㎡)</label><input id="room" inputmode="decimal" value="185"></div>
+  <div class="row"><label for="hall">강당 넓이 (㎡, 없으면 0)</label><input id="hall" inputmode="decimal" value="0"></div>
+  <div class="row"><label for="near">같은 건물에 무엇이 있나요?</label><select id="near"><option value="none">아래에 해당하는 것 없음</option><option value="dorm">기숙사</option><option value="aca">다른 학원</option><option value="multi">노래방·고시원·PC방 같은 다른 다중이용업소</option></select></div>
+  <div class="row" id="gO"><label for="other">다른 학원들의 수용인원 합계 (명, 모르면 강의실 넓이 ÷ 1.9)</label><input id="other" inputmode="numeric" value="211"></div>
+  <div class="row"><label for="wall">그 가게와 우리 학원 사이가 방화구획으로 나뉘어 있나요?</label><select id="wall"><option value="n">아니오 또는 모름</option><option value="y">네, 도면으로 확인함</option></select></div>
+ </div>
+ <div class="big" id="out"></div>
+</div>
+<div class="ad">광고 자리</div>
+<div class="card txt"><h2>업종마다 기준이 다릅니다</h2><ul>
+<li><b>넓이와 관계없이 대상</b>: 노래방, 단란주점·유흥주점, 고시원, 산후조리원, 영화관·비디오방, 안마시술소, 방을 나눠 놓은 실내 스크린골프장</li>
+<li><b>넓이로 갈리는 곳</b>: 음식점·카페·제과점은 100㎡ 이상, 지하층이면 66㎡ 이상</li>
+<li><b>1층이면 빠지는 곳</b>: 음식점·카페·제과점, PC방, 오락실. 주된 출입문이 바깥 땅과 바로 이어져야 하고, 가게 안 계단으로 두 층을 같이 쓰면 빠지지 않습니다</li>
+<li><b>수용인원으로 갈리는 곳</b>: 학원은 300명 이상, 또는 100명 이상이면서 같은 건물에 다른 학원·기숙사·다중이용업소가 있을 때</li></ul></div>
+<div class="card txt"><h2>계산 예</h2><p><b>2층 카페 120㎡</b> → 100㎡ 이상이고 1층이 아니므로 대상입니다. 같은 카페가 1층이고 문을 열면 바로 길이라면 대상이 아닙니다.</p><p><b>지하 술집 겸 식당 70㎡</b> → 지하층 기준 66㎡를 넘어 대상입니다. 지상 2층이었다면 100㎡ 아래라 대상이 아닙니다.</p><p><b>강의실 등 185㎡ 학원</b> → 185 ÷ 1.9 = 97.4, 반올림해 97명. 100명 아래라 혼자 있는 건물이면 대상이 아닙니다.</p></div>
+<div class="card txt"><h2>대상이라면 순서가 중요합니다</h2><ol><li>인테리어 공사를 시작하기 전에 관할 소방서에 안전시설등 설치신고를 합니다.</li><li>공사가 끝나면 완공신고를 하고 현장 확인을 받습니다.</li><li>완비증명서를 받은 뒤 구청·시청 영업신고나 등록에 냅니다.</li></ol><p>서류와 비상구 크기, 과태료는 <a href="../blog/multi-use-business-fire-certificate/index.html">완비증명 받는 순서와 서류</a>에, 학원의 넓이별 표는 <a href="../blog/academy-fire-certificate-capacity/index.html">완비증명이 필요한 학원</a>에 있습니다.</p></div>
+<div class="card txt"><h2>알아 둘 점</h2><ul><li>완비증명 대상이 아니어도 소화기, 유도등 같은 건물 소방시설은 따로 갖춰야 합니다.</li><li>화재위험평가 결과에 따라 이 표에 없는 가게가 대상이 되는 경우도 있습니다.</li><li>이 확인기는 안내용입니다. 마지막 판단은 관할 소방서가 도면을 보고 합니다.</li></ul><p class="note">근거와 원문: <a href="https://www.nepla.ai/law/%EB%8B%A4%EC%A4%91%EC%9D%B4%EC%9A%A9%EC%97%85%EC%86%8C%EC%9D%98-%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%9C-%ED%8A%B9%EB%B3%84%EB%B2%95-%EC%8B%9C%ED%96%89%EB%A0%B9" target="_blank" rel="noopener">다중이용업소법 시행령 제2조</a> · <a href="https://www.nepla.ai/law/%EB%8B%A4%EC%A4%91%EC%9D%B4%EC%9A%A9%EC%97%85%EC%86%8C%EC%9D%98-%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%9C-%ED%8A%B9%EB%B3%84%EB%B2%95-%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99" target="_blank" rel="noopener">시행규칙 제2조(방탈출·키즈·만화카페)</a></p></div>
