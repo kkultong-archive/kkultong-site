@@ -55,5 +55,5 @@ NEW14 = [
 <li>교습소와 개인과외는 시행령이 가리키는 「학원」과 구분됩니다. 간판과 등록 종류가 헷갈리면 교육지원청에 등록 종류부터 확인하세요.</li>
 </ul>
 <p class="note">근거와 원문: <a href="https://www.nepla.ai/law/%EB%8B%A4%EC%A4%91%EC%9D%B4%EC%9A%A9%EC%97%85%EC%86%8C%EC%9D%98-%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%9C-%ED%8A%B9%EB%B3%84%EB%B2%95-%EC%8B%9C%ED%96%89%EB%A0%B9" target="_blank" rel="noopener">다중이용업소법 시행령 제2조(2026-07-01 시행)</a> · <a href="https://www.nepla.ai/wiki/행정과-안전/경찰-재난-소방-안전/-유권해석-소방시설-설치-및-관리에-관한-법률-시행령-별표-7-수용인원의-산정-방법-제17조-관련-5zl8p6yvlnmk" target="_blank" rel="noopener">소방시설법 시행령 별표 7 수용인원 계산</a> · <a href="https://www.nepla.ai/wiki/행정과-안전/경찰-재난-소방-안전/-법제처-유권해석-둘-이상의-학원의-다중이용업-해당-기준-관련-다중이용업소의-안전관리에-관한-특별법-시행령-제2조-관련-veknoodrn7qj" target="_blank" rel="noopener">법제처 해석 15-0561</a> · <a href="https://kfpa.or.kr/mem/pdf_file/F/156/F156_2.pdf" target="_blank" rel="noopener">한국화재보험협회 다중이용업소 자료</a>. 2026-12-24 확인. 일반적인 안내이며, 대상인지는 관할 소방서가 도면을 보고 판단합니다.</p>''',
- [("fire-extinguisher", "우리 학원 소화기 개수 계산하기"), ("pyeong", "평 ↔ ㎡ 환산하기")]),
+ [("fire-certificate", "완비증명 대상인지 바로 확인하기"), ("fire-extinguisher", "우리 학원 소화기 개수 계산하기"), ("pyeong", "평 ↔ ㎡ 환산하기")]),
 ]
