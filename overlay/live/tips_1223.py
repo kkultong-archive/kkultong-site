@@ -96,5 +96,5 @@ NEW13 = [
 <li>창틀 주변과 붙박이장 뒤 곰팡이(단열은 3년)</li>
 </ul>
 <p class="note">근거와 원문: <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1222/3-1-1-3/parsed/content.view.html" target="_blank" rel="noopener">찾기쉬운 생활법령정보: 하자담보책임기간</a> · <a href="https://www.law.go.kr/flDownload.do?flSeq=81696407" target="_blank" rel="noopener">공동주택관리법 시행령 별표 4</a> · <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1222/3-2-1-7/parsed/content.view.html" target="_blank" rel="noopener">하자보수 분쟁의 해결</a> · <a href="https://www.adc.go.kr" target="_blank" rel="noopener">하자관리정보시스템</a>. 2026-12-23 확인. 일반적인 안내이며 법률 자문이 아닙니다. 다툼이 있으면 하자심사·분쟁조정위원회나 전문가에게 확인하세요.</p>''',
- [("date-add", "입주일로 끝나는 날 계산하기"), ("pyeong", "평 ↔ ㎡ 환산하기")]),
+ [("defect-warranty", "우리 집 하자 기간 계산하기"), ("pyeong", "평 ↔ ㎡ 환산하기")]),
 ]
