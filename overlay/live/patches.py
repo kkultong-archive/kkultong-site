@@ -16,6 +16,7 @@ for _d, _s in {
  '2026-12-21': 'card-deduction-guide-2026',
  '2026-12-22': 'hometown-donation-tax-credit-2026 fire-extinguisher-install-standard-2026',
  '2026-12-23': 'multi-use-business-fire-certificate apartment-defect-warranty-period',
+ '2026-12-24': 'academy-fire-certificate-capacity',
 }.items():
     for _x in _s.split(): PUB[_x] = _d
 P += [
